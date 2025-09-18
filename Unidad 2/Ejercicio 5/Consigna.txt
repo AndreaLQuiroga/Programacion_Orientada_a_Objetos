@@ -1,0 +1,26 @@
+ La Secretaría de Bienestar Social de la Universidad Nacional de San Juan, tiene un archivo con 
+los beneficiarios de becas, “beneficiarios.csv” y un archivo con las becas otorgadas “becas.csv”. 
+De los beneficiarios de becas, el archivo “beneficiarios.csv”, registra: dni, nombre, apellido, 
+carrera que cursa, sigla de Facultad, año que cursa, promedio, idBeca. 
+De las becas otorgadas, el archivo “becas.csv”, registra: idBeca, tipo de beca (‘F’- Fotocopia, 
+‘T´-Transporte, ‘A’-Ayuda Económica), importe de la beca. 
+Nota: los archivos no presentan ningún orden en particular, y el separador utilizado es el “;”. 
+El analista de sistemas de la Secretaría le solicita a usted un programa en Python, para 
+procesar ambos archivos.  
+El programa debe: 
+1. Crear las clases Beca y Beneficiario. Los datos de los archivos representan el estado de 
+los objetos pertenecientes a estas clases. 
+2. Cargar los datos de los Beneficiarios en un ManejadorBeneficiarios, leyendo los datos 
+del archivo “beneficiarios.csv” 
+3. Cargar los datos de las Becas en un ManejadorBecas, leyendo los datos del archivo 
+“becas.csv”. 
+A través de un menú de opciones, llevar a cabo las siguientes funcionalidades: 
+a. Leer por teclado un tipo de Beca, e informar los beneficiarios de dicha beca y el 
+importe total que debe disponer la Secretaría para el pago de dicha Beca. 
+b. Leer por teclado un dni, informar si el beneficiario tiene más de una beca, 
+mostrando nombre y apellido. 
+c. Listar los beneficiarios, ordenados de mayor a menor por Facultad. 
+Regla de negocio: para resolver este último punto, el analista le solicita que 
+sobrecargue el operador “>”. 
+d. Listar nombre, apellido y promedio de los estudiantes, que poseyendo un 
+promedio mayor que 8, no poseen beca de ayuda económica.

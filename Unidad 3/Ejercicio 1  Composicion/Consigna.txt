@@ -1,0 +1,22 @@
+Contexto: 
+El sistema de gestión de reservas para el hotel "Paraíso Tropical" requiere modelar la relación 
+entre el hotel y sus habitaciones. En este contexto, cada hotel está compuesto por múltiples 
+habitaciones, y cada habitación pertenece exclusivamente a un hotel. El objetivo de este modelo 
+es facilitar la gestión eficiente de las habitaciones dentro del hotel, asegurando que cada 
+habitación esté asociada correctamente a su hotel correspondiente. Esto permitirá al personal del 
+hotel gestionar reservas, disponibilidad y mantenimiento de manera efectiva. 
+Se pide: 
+a- Definir las clases Hotel y Habitación con sus atributos y métodos necesarios. 
+b- Definir una clase Gestor de Hotel, para instanciar los objetos desde el archivo “Hoteles.csv”. 
+c- Implementar un menú de opciones que permita: 
+1. Agregar habitaciones al hotel. 
+2. Reservar una habitación. 
+3. Liberar una habitación. 
+4. Dado un tipo de habitación (sencilla, doble, suite), mostrar número y piso de las 
+habitaciones de ese tipo. 
+5. Mostrar la cantidad de habitaciones libres por piso. 
+6. Para cada tipo de habitación mostrar el detalle asociado con el siguiente formato: 
+Tipo_de habitacion: xxxxxxxxxx 
+Número     piso      Precio por noche       Disponobilidad 
+xxxxx       xx          xxx                   xxxx
+

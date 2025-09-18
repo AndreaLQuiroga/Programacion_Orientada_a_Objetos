@@ -1,0 +1,28 @@
+Ejercicio 1
+
+
+Codifique la clase "Tarjeta Sube" utilizando el lenguaje Python, usando módulos. 
+Escriba una función test(), que lea desde teclado los datos (los datos los lee dentro de la 
+función), para crear 3 objetos de la clase, verificando el funcionamiento correcto de todos los 
+métodos. 
+En otro módulo, hacer el programa principal que invoque a la función test. 
+Reglas de negocio: 
+El método Pagar_pasaje(Importe), debe verificar si hay saldo suficiente, en caso afirmativo 
+llevar a cabo la operación e informar el nuevo saldo, y en caso negativo, devolver un valor 
+negativo que se deberá chequear para saber si se pudo realizar el pago. 
+El método cargar_saldo(importe), debe verificar que el importe sea positivo. 
+Lea atentamente el enunciado, identifique las clases y los gestores/manejadores. 
+Escriba el código de cada una de las clases y de los gestores/manejadores, uno por cada 
+módulo. 
+NO SE PERMITE sacar de los gestores/manejadoressublistas para resolver lo solicitado.
+
+
+
+Ejercicio 2
+
+ 
+Codificar en un módulo una clase Controlador, basada en una lista de Python, para almacenar 
+objetos de la clase Tarjeta Sube, desarrollada en el módulo del ejercicio 1. La clase contenedora deberá tener los métodos necesarios que resuelvan 
+1. Agregar tarjetas Sube a la lista, validando que sea un objeto de la clase Tarjeta Sube
+2. Recorrer el contenedor y mostrar el número de las Tarjetas Sube cuyo saldo sea negativo. 
+3. Agregue los métodos necesarios para resolver el siguiente diagrama de secuencia.

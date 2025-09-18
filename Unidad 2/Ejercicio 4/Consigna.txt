@@ -1,0 +1,23 @@
+La Universidad Nacional de San Juan necesita una aplicación que maneje la información de las 
+distintas carreras de grado que ofrece a través   de las cinco Facultades que la conforman. 
+Para ello cuenta con dos archivos Facultades.csv y Carreras.csv, separados por punto y coma. 
+Los datos almacenados en el archivo Facultades son: código de Facultad, Nombre, dirección, 
+localidad, teléfono de contacto. 
+Los datos almacenados en el archivo Carreras: código de carrera, nombre, fecha de Inicio, 
+duración, título que otorga y código de la facultad en la que se dicta. 
+Usted es el programador del sistema, y se le pide un programa para procesar ambos archivos, 
+que permita leer los datos de los Facultad y los Datos de Carreras yalmacenarlos en la 
+colección arreglonumpy. 
+Para cargar los datos en memoria, deberá crear una clase ManejadorFacultad, y una clase 
+ManejadordeCarrera 
+El analista funcional del sistema le encarga a usted que desarrolle un programa que lleve a 
+cabo las siguientes funcionalidades: 
+a) Cargar los datos de las Carreras desde el archivo Carreras.csv. 
+b) Cargar los datos de las Facultades desde del archivo Facultades.csv. 
+c) Dado el Nombre de una Carrera, mostrar el nombre de la Facultad en la que se dicta.
+d) Para todas las facultades calcular y mostrar la cantidad de carreras que se dictan en 
+cada una de ellas. 
+e) Dado el nombre de una Facultad, generar un listado ordenado alfabéticamente, que 
+muestre: nombre y duración de de las carreras que en ella se dictan. Para ello, el 
+analista le solicita que en la clase que representa a las carreras, sobrecargue el 
+operador __lt__. 

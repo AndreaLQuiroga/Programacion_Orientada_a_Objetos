@@ -1,0 +1,17 @@
+Contexto: 
+En un sistema de gestión bibliotecaria, es necesario modelar la relación entre una biblioteca y los 
+libros que contiene. En este contexto, una biblioteca puede tener múltiples libros, pero un libro 
+puede existir independientemente de la biblioteca (por ejemplo, puede estar disponible en otra 
+biblioteca o en una colección personal). Esta relación de agregación implica que los libros son 
+parte de la biblioteca, pero no dependen completamente de ella. 
+Se pide: 
+
+a- Definir las clases involucradas en el diagrama, con sus atributos y 
+métodos correspondientes. 
+b- Definir una clase Gestor de Biblioteca, para instanciar los objetos desde el archivo 
+"Biblioteca.csv". 
+c- Implementar un menú de opciones que permita: 
+a) Agregar Libro: Permitir a la biblioteca agregar un nuevo libro a su colección. 
+b) Eliminar Libro: Permitir a la biblioteca eliminar un libro de su colección. 
+c) Para un Titulo de libro ingresado por teclado, mostrar nombre de la biblioteca en la que se encuentra, nombre del Autor y Género 
+d) Listar Libros: Mostrar el nombre de todos los libros disponibles en la biblioteca. 

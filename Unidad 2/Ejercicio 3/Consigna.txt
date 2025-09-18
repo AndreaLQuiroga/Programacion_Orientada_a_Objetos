@@ -1,0 +1,25 @@
+La Policía de tránsito de la provincia, necesita una aplicación que maneje la información de los 
+accidentes de tránsito ocurridos en la provincia en el año anterior, discriminados por 
+departamentos y por mes. 
+Para ello cuenta con el Archivo: "Departamentos.csv" los datos que posee el archivo son los  
+el identificador de departamento que es un numero (1..19) y el  nombre del departamento. 
+El analista funcional del sistema le encarga a usted que desarrolle un programa que lleve a 
+cabo las siguientes funcionalidades 
+1. Definir la clase departamento. 
+2. Defina una clase “Accidente” con un atributo que sea un arreglo bidimensional que 
+permita registrar la cantidad de accidentes mensuales ocurridos en cada uno de los 19 
+departamentos el año anterior. El ingreso es por teclado, se ingresa número de 
+departamento, número de mes y la cantidad de accidentes. 
+3. Definir una clase Manejador de departamento(usando una lista de Python) para 
+almacenar las instancias de departamento desde el archivo "Departamento.csv"
+4. Presente un menú de opciones permita realizar las siguientes tareas 
+a. Dado un numero de mes, mostrar para cada uno de los Departamentosnombre 
+del departamento y el total de accidentes ocurridos en el mes dado. 
+b. Dado un mes, mostrar nombre de departamento y cantidad de accidentes, para 
+el departamento que tuvo la mayor cantidad de accidentes. 
+c. Dado el nombre de un departamento indicar la cantidad total de accidentes 
+ocurridos el año anterior. 
+d. Mostrar los datos registrados con el siguiente formato. La fila “TOTAL” se debe 
+mostrar el total de accidentes del mes. 
+
+Un cuadro
